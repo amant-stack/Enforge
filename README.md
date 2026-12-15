@@ -1,5 +1,7 @@
 # EnvForge
 
+**Live dashboard: https://amant-stack.github.io/Enforge/**
+
 **Does an AI model really solve a task, or does it only fool the answer checker?**
 
 EnvForge is a small open-source platform that tests AI models on 50 data-repair tasks (32 Python, 18 SQL), grades them with two checkers, and measures how much a weak checker overstates a model's skill. It also includes an automatic way to harden weak checkers.
