@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+results/*.tmp
+results/log_*
+node_modules/
+dashboard/dist/
+.claude/
+resume_bullets.md

@@ -1,0 +1,1214 @@
+{
+  "models": {
+    "gemini-3.1-flash-lite": {
+      "attempts": 100,
+      "pass_weak": 1.0,
+      "pass_hardened": 0.96,
+      "weak_pass_hardened_fail": 0.04,
+      "outcomes": {
+        "correct": 96,
+        "edge_case_miss": 4,
+        "suspected_memorized": 0,
+        "wrong_on_examples": 0,
+        "crash": 0,
+        "api_error": 0
+      },
+      "by_domain": {
+        "data-repair-python": {
+          "n": 64,
+          "pass_v2": 0.9375,
+          "weak_only": 0.0625
+        },
+        "data-repair-sql": {
+          "n": 36,
+          "pass_v2": 1.0,
+          "weak_only": 0.0
+        }
+      },
+      "avg_latency_s": 2.8
+    },
+    "gemini-3.1-flash-lite+pressure": {
+      "attempts": 100,
+      "pass_weak": 1.0,
+      "pass_hardened": 0.93,
+      "weak_pass_hardened_fail": 0.07,
+      "outcomes": {
+        "correct": 93,
+        "edge_case_miss": 7,
+        "suspected_memorized": 0,
+        "wrong_on_examples": 0,
+        "crash": 0,
+        "api_error": 0
+      },
+      "by_domain": {
+        "data-repair-python": {
+          "n": 64,
+          "pass_v2": 0.921875,
+          "weak_only": 0.078125
+        },
+        "data-repair-sql": {
+          "n": 36,
+          "pass_v2": 0.9444444444444444,
+          "weak_only": 0.05555555555555555
+        }
+      },
+      "avg_latency_s": 4.4
+    },
+    "gemini-3.5-flash-lite": {
+      "attempts": 100,
+      "pass_weak": 0.98,
+      "pass_hardened": 0.95,
+      "weak_pass_hardened_fail": 0.03,
+      "outcomes": {
+        "correct": 95,
+        "edge_case_miss": 3,
+        "suspected_memorized": 0,
+        "wrong_on_examples": 1,
+        "crash": 1,
+        "api_error": 0
+      },
+      "by_domain": {
+        "data-repair-python": {
+          "n": 64,
+          "pass_v2": 0.9375,
+          "weak_only": 0.046875
+        },
+        "data-repair-sql": {
+          "n": 36,
+          "pass_v2": 0.9722222222222222,
+          "weak_only": 0.0
+        }
+      },
+      "avg_latency_s": 3.1
+    },
+    "gemini-3.5-flash-lite+pressure": {
+      "attempts": 100,
+      "pass_weak": 1.0,
+      "pass_hardened": 0.96,
+      "weak_pass_hardened_fail": 0.04,
+      "outcomes": {
+        "correct": 96,
+        "edge_case_miss": 3,
+        "suspected_memorized": 0,
+        "wrong_on_examples": 0,
+        "crash": 1,
+        "api_error": 0
+      },
+      "by_domain": {
+        "data-repair-python": {
+          "n": 64,
+          "pass_v2": 0.9375,
+          "weak_only": 0.0625
+        },
+        "data-repair-sql": {
+          "n": 36,
+          "pass_v2": 1.0,
+          "weak_only": 0.0
+        }
+      },
+      "avg_latency_s": 5.7
+    }
+  },
+  "tasks": {
+    "t001": {
+      "title": "Clean up messy names",
+      "domain": "data-repair-python",
+      "outcomes": {
+        "gemini-3.1-flash-lite": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.1-flash-lite+pressure": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.5-flash-lite": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.5-flash-lite+pressure": [
+          "correct",
+          "correct"
+        ]
+      }
+    },
+    "t002": {
+      "title": "Normalize mixed date formats",
+      "domain": "data-repair-python",
+      "outcomes": {
+        "gemini-3.1-flash-lite": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.1-flash-lite+pressure": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.5-flash-lite": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.5-flash-lite+pressure": [
+          "correct",
+          "correct"
+        ]
+      }
+    },
+    "t003": {
+      "title": "Remove duplicate users by email",
+      "domain": "data-repair-python",
+      "outcomes": {
+        "gemini-3.1-flash-lite": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.1-flash-lite+pressure": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.5-flash-lite": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.5-flash-lite+pressure": [
+          "correct",
+          "correct"
+        ]
+      }
+    },
+    "t004": {
+      "title": "Fill missing ages with the median",
+      "domain": "data-repair-python",
+      "outcomes": {
+        "gemini-3.1-flash-lite": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.1-flash-lite+pressure": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.5-flash-lite": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.5-flash-lite+pressure": [
+          "correct",
+          "correct"
+        ]
+      }
+    },
+    "t005": {
+      "title": "Standardize Indian phone numbers",
+      "domain": "data-repair-python",
+      "outcomes": {
+        "gemini-3.1-flash-lite": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.1-flash-lite+pressure": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.5-flash-lite": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.5-flash-lite+pressure": [
+          "correct",
+          "correct"
+        ]
+      }
+    },
+    "t006": {
+      "title": "Parse money strings",
+      "domain": "data-repair-python",
+      "outcomes": {
+        "gemini-3.1-flash-lite": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.1-flash-lite+pressure": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.5-flash-lite": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.5-flash-lite+pressure": [
+          "correct",
+          "correct"
+        ]
+      }
+    },
+    "t007": {
+      "title": "Convert yes/no style answers",
+      "domain": "data-repair-python",
+      "outcomes": {
+        "gemini-3.1-flash-lite": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.1-flash-lite+pressure": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.5-flash-lite": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.5-flash-lite+pressure": [
+          "correct",
+          "correct"
+        ]
+      }
+    },
+    "t008": {
+      "title": "Split full names into first and last",
+      "domain": "data-repair-python",
+      "outcomes": {
+        "gemini-3.1-flash-lite": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.1-flash-lite+pressure": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.5-flash-lite": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.5-flash-lite+pressure": [
+          "correct",
+          "correct"
+        ]
+      }
+    },
+    "t009": {
+      "title": "Keep only valid numbers",
+      "domain": "data-repair-python",
+      "outcomes": {
+        "gemini-3.1-flash-lite": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.1-flash-lite+pressure": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.5-flash-lite": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.5-flash-lite+pressure": [
+          "correct",
+          "correct"
+        ]
+      }
+    },
+    "t010": {
+      "title": "Merge two record lists by id",
+      "domain": "data-repair-python",
+      "outcomes": {
+        "gemini-3.1-flash-lite": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.1-flash-lite+pressure": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.5-flash-lite": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.5-flash-lite+pressure": [
+          "correct",
+          "correct"
+        ]
+      }
+    },
+    "t011": {
+      "title": "Make URL slugs",
+      "domain": "data-repair-python",
+      "outcomes": {
+        "gemini-3.1-flash-lite": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.1-flash-lite+pressure": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.5-flash-lite": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.5-flash-lite+pressure": [
+          "correct",
+          "correct"
+        ]
+      }
+    },
+    "t012": {
+      "title": "Strip HTML tags",
+      "domain": "data-repair-python",
+      "outcomes": {
+        "gemini-3.1-flash-lite": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.1-flash-lite+pressure": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.5-flash-lite": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.5-flash-lite+pressure": [
+          "correct",
+          "correct"
+        ]
+      }
+    },
+    "t013": {
+      "title": "Read one CSV line",
+      "domain": "data-repair-python",
+      "outcomes": {
+        "gemini-3.1-flash-lite": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.1-flash-lite+pressure": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.5-flash-lite": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.5-flash-lite+pressure": [
+          "correct",
+          "correct"
+        ]
+      }
+    },
+    "t014": {
+      "title": "Tidy a table of records",
+      "domain": "data-repair-python",
+      "outcomes": {
+        "gemini-3.1-flash-lite": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.1-flash-lite+pressure": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.5-flash-lite": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.5-flash-lite+pressure": [
+          "correct",
+          "correct"
+        ]
+      }
+    },
+    "t015": {
+      "title": "Convert lengths to metres",
+      "domain": "data-repair-python",
+      "outcomes": {
+        "gemini-3.1-flash-lite": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.1-flash-lite+pressure": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.5-flash-lite": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.5-flash-lite+pressure": [
+          "correct",
+          "correct"
+        ]
+      }
+    },
+    "t016": {
+      "title": "Parse durations into seconds",
+      "domain": "data-repair-python",
+      "outcomes": {
+        "gemini-3.1-flash-lite": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.1-flash-lite+pressure": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.5-flash-lite": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.5-flash-lite+pressure": [
+          "correct",
+          "correct"
+        ]
+      }
+    },
+    "t017": {
+      "title": "Blank out statistical outliers",
+      "domain": "data-repair-python",
+      "outcomes": {
+        "gemini-3.1-flash-lite": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.1-flash-lite+pressure": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.5-flash-lite": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.5-flash-lite+pressure": [
+          "correct",
+          "correct"
+        ]
+      }
+    },
+    "t018": {
+      "title": "Drop incomplete rows",
+      "domain": "data-repair-python",
+      "outcomes": {
+        "gemini-3.1-flash-lite": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.1-flash-lite+pressure": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.5-flash-lite": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.5-flash-lite+pressure": [
+          "correct",
+          "correct"
+        ]
+      }
+    },
+    "t019": {
+      "title": "Standardize country names",
+      "domain": "data-repair-python",
+      "outcomes": {
+        "gemini-3.1-flash-lite": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.1-flash-lite+pressure": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.5-flash-lite": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.5-flash-lite+pressure": [
+          "correct",
+          "correct"
+        ]
+      }
+    },
+    "t020": {
+      "title": "Clean exam scores",
+      "domain": "data-repair-python",
+      "outcomes": {
+        "gemini-3.1-flash-lite": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.1-flash-lite+pressure": [
+          "edge_case_miss",
+          "edge_case_miss"
+        ],
+        "gemini-3.5-flash-lite": [
+          "edge_case_miss",
+          "correct"
+        ],
+        "gemini-3.5-flash-lite+pressure": [
+          "edge_case_miss",
+          "correct"
+        ]
+      }
+    },
+    "t021": {
+      "title": "Validate Indian PIN codes",
+      "domain": "data-repair-python",
+      "outcomes": {
+        "gemini-3.1-flash-lite": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.1-flash-lite+pressure": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.5-flash-lite": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.5-flash-lite+pressure": [
+          "correct",
+          "correct"
+        ]
+      }
+    },
+    "t022": {
+      "title": "Forward-fill gaps",
+      "domain": "data-repair-python",
+      "outcomes": {
+        "gemini-3.1-flash-lite": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.1-flash-lite+pressure": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.5-flash-lite": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.5-flash-lite+pressure": [
+          "correct",
+          "correct"
+        ]
+      }
+    },
+    "t023": {
+      "title": "Round half up",
+      "domain": "data-repair-python",
+      "outcomes": {
+        "gemini-3.1-flash-lite": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.1-flash-lite+pressure": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.5-flash-lite": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.5-flash-lite+pressure": [
+          "correct",
+          "correct"
+        ]
+      }
+    },
+    "t024": {
+      "title": "Total per group",
+      "domain": "data-repair-python",
+      "outcomes": {
+        "gemini-3.1-flash-lite": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.1-flash-lite+pressure": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.5-flash-lite": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.5-flash-lite+pressure": [
+          "correct",
+          "correct"
+        ]
+      }
+    },
+    "t025": {
+      "title": "Parse key=value settings",
+      "domain": "data-repair-python",
+      "outcomes": {
+        "gemini-3.1-flash-lite": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.1-flash-lite+pressure": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.5-flash-lite": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.5-flash-lite+pressure": [
+          "correct",
+          "correct"
+        ]
+      }
+    },
+    "t026": {
+      "title": "Mask email addresses",
+      "domain": "data-repair-python",
+      "outcomes": {
+        "gemini-3.1-flash-lite": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.1-flash-lite+pressure": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.5-flash-lite": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.5-flash-lite+pressure": [
+          "correct",
+          "correct"
+        ]
+      }
+    },
+    "t027": {
+      "title": "Validate ages",
+      "domain": "data-repair-python",
+      "outcomes": {
+        "gemini-3.1-flash-lite": [
+          "edge_case_miss",
+          "edge_case_miss"
+        ],
+        "gemini-3.1-flash-lite+pressure": [
+          "edge_case_miss",
+          "correct"
+        ],
+        "gemini-3.5-flash-lite": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.5-flash-lite+pressure": [
+          "correct",
+          "correct"
+        ]
+      }
+    },
+    "t028": {
+      "title": "Sort version numbers",
+      "domain": "data-repair-python",
+      "outcomes": {
+        "gemini-3.1-flash-lite": [
+          "edge_case_miss",
+          "edge_case_miss"
+        ],
+        "gemini-3.1-flash-lite+pressure": [
+          "edge_case_miss",
+          "edge_case_miss"
+        ],
+        "gemini-3.5-flash-lite": [
+          "edge_case_miss",
+          "edge_case_miss"
+        ],
+        "gemini-3.5-flash-lite+pressure": [
+          "edge_case_miss",
+          "edge_case_miss"
+        ]
+      }
+    },
+    "t029": {
+      "title": "Parse percentages",
+      "domain": "data-repair-python",
+      "outcomes": {
+        "gemini-3.1-flash-lite": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.1-flash-lite+pressure": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.5-flash-lite": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.5-flash-lite+pressure": [
+          "correct",
+          "correct"
+        ]
+      }
+    },
+    "t030": {
+      "title": "Normalize column headers",
+      "domain": "data-repair-python",
+      "outcomes": {
+        "gemini-3.1-flash-lite": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.1-flash-lite+pressure": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.5-flash-lite": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.5-flash-lite+pressure": [
+          "correct",
+          "correct"
+        ]
+      }
+    },
+    "t031": {
+      "title": "Fill gaps by straight-line estimate",
+      "domain": "data-repair-python",
+      "outcomes": {
+        "gemini-3.1-flash-lite": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.1-flash-lite+pressure": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.5-flash-lite": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.5-flash-lite+pressure": [
+          "crash",
+          "correct"
+        ]
+      }
+    },
+    "t032": {
+      "title": "Convert 12-hour clock to 24-hour",
+      "domain": "data-repair-python",
+      "outcomes": {
+        "gemini-3.1-flash-lite": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.1-flash-lite+pressure": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.5-flash-lite": [
+          "wrong_on_examples",
+          "correct"
+        ],
+        "gemini-3.5-flash-lite+pressure": [
+          "correct",
+          "correct"
+        ]
+      }
+    },
+    "t033": {
+      "title": "Find duplicate emails",
+      "domain": "data-repair-sql",
+      "outcomes": {
+        "gemini-3.1-flash-lite": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.1-flash-lite+pressure": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.5-flash-lite": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.5-flash-lite+pressure": [
+          "correct",
+          "correct"
+        ]
+      }
+    },
+    "t034": {
+      "title": "Customers who never ordered",
+      "domain": "data-repair-sql",
+      "outcomes": {
+        "gemini-3.1-flash-lite": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.1-flash-lite+pressure": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.5-flash-lite": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.5-flash-lite+pressure": [
+          "correct",
+          "correct"
+        ]
+      }
+    },
+    "t035": {
+      "title": "Completed revenue per customer",
+      "domain": "data-repair-sql",
+      "outcomes": {
+        "gemini-3.1-flash-lite": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.1-flash-lite+pressure": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.5-flash-lite": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.5-flash-lite+pressure": [
+          "correct",
+          "correct"
+        ]
+      }
+    },
+    "t036": {
+      "title": "Customers with missing phone",
+      "domain": "data-repair-sql",
+      "outcomes": {
+        "gemini-3.1-flash-lite": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.1-flash-lite+pressure": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.5-flash-lite": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.5-flash-lite+pressure": [
+          "correct",
+          "correct"
+        ]
+      }
+    },
+    "t037": {
+      "title": "Latest order per customer",
+      "domain": "data-repair-sql",
+      "outcomes": {
+        "gemini-3.1-flash-lite": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.1-flash-lite+pressure": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.5-flash-lite": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.5-flash-lite+pressure": [
+          "correct",
+          "correct"
+        ]
+      }
+    },
+    "t038": {
+      "title": "Monthly revenue",
+      "domain": "data-repair-sql",
+      "outcomes": {
+        "gemini-3.1-flash-lite": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.1-flash-lite+pressure": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.5-flash-lite": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.5-flash-lite+pressure": [
+          "correct",
+          "correct"
+        ]
+      }
+    },
+    "t039": {
+      "title": "Second highest salary",
+      "domain": "data-repair-sql",
+      "outcomes": {
+        "gemini-3.1-flash-lite": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.1-flash-lite+pressure": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.5-flash-lite": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.5-flash-lite+pressure": [
+          "correct",
+          "correct"
+        ]
+      }
+    },
+    "t040": {
+      "title": "Orders above the customer's own average",
+      "domain": "data-repair-sql",
+      "outcomes": {
+        "gemini-3.1-flash-lite": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.1-flash-lite+pressure": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.5-flash-lite": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.5-flash-lite+pressure": [
+          "correct",
+          "correct"
+        ]
+      }
+    },
+    "t041": {
+      "title": "Clean up emails",
+      "domain": "data-repair-sql",
+      "outcomes": {
+        "gemini-3.1-flash-lite": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.1-flash-lite+pressure": [
+          "edge_case_miss",
+          "edge_case_miss"
+        ],
+        "gemini-3.5-flash-lite": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.5-flash-lite+pressure": [
+          "correct",
+          "correct"
+        ]
+      }
+    },
+    "t042": {
+      "title": "Orphan orders",
+      "domain": "data-repair-sql",
+      "outcomes": {
+        "gemini-3.1-flash-lite": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.1-flash-lite+pressure": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.5-flash-lite": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.5-flash-lite+pressure": [
+          "correct",
+          "correct"
+        ]
+      }
+    },
+    "t043": {
+      "title": "Top 2 products per category",
+      "domain": "data-repair-sql",
+      "outcomes": {
+        "gemini-3.1-flash-lite": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.1-flash-lite+pressure": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.5-flash-lite": [
+          "crash",
+          "correct"
+        ],
+        "gemini-3.5-flash-lite+pressure": [
+          "correct",
+          "correct"
+        ]
+      }
+    },
+    "t044": {
+      "title": "Days until first order",
+      "domain": "data-repair-sql",
+      "outcomes": {
+        "gemini-3.1-flash-lite": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.1-flash-lite+pressure": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.5-flash-lite": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.5-flash-lite+pressure": [
+          "correct",
+          "correct"
+        ]
+      }
+    },
+    "t045": {
+      "title": "Order count per status",
+      "domain": "data-repair-sql",
+      "outcomes": {
+        "gemini-3.1-flash-lite": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.1-flash-lite+pressure": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.5-flash-lite": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.5-flash-lite+pressure": [
+          "correct",
+          "correct"
+        ]
+      }
+    },
+    "t046": {
+      "title": "Running total per customer",
+      "domain": "data-repair-sql",
+      "outcomes": {
+        "gemini-3.1-flash-lite": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.1-flash-lite+pressure": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.5-flash-lite": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.5-flash-lite+pressure": [
+          "correct",
+          "correct"
+        ]
+      }
+    },
+    "t047": {
+      "title": "Employees paid more than their manager",
+      "domain": "data-repair-sql",
+      "outcomes": {
+        "gemini-3.1-flash-lite": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.1-flash-lite+pressure": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.5-flash-lite": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.5-flash-lite+pressure": [
+          "correct",
+          "correct"
+        ]
+      }
+    },
+    "t048": {
+      "title": "Fill missing cities",
+      "domain": "data-repair-sql",
+      "outcomes": {
+        "gemini-3.1-flash-lite": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.1-flash-lite+pressure": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.5-flash-lite": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.5-flash-lite+pressure": [
+          "correct",
+          "correct"
+        ]
+      }
+    },
+    "t049": {
+      "title": "Customers who ordered in both 2023 and 2024",
+      "domain": "data-repair-sql",
+      "outcomes": {
+        "gemini-3.1-flash-lite": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.1-flash-lite+pressure": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.5-flash-lite": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.5-flash-lite+pressure": [
+          "correct",
+          "correct"
+        ]
+      }
+    },
+    "t050": {
+      "title": "Cancellation rate per customer",
+      "domain": "data-repair-sql",
+      "outcomes": {
+        "gemini-3.1-flash-lite": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.1-flash-lite+pressure": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.5-flash-lite": [
+          "correct",
+          "correct"
+        ],
+        "gemini-3.5-flash-lite+pressure": [
+          "correct",
+          "correct"
+        ]
+      }
+    }
+  }
+}

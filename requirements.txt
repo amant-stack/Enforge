@@ -1,0 +1,6 @@
+google-genai
+langgraph
+python-dotenv
+pytest
+pandas
+matplotlib
