@@ -1,0 +1,8 @@
+# phase 2 (GRPO). Use a separate venv: python -m venv train/.venv
+# torch with CUDA: pip install torch --index-url https://download.pytorch.org/whl/cu128
+transformers
+accelerate
+peft
+trl
+datasets
+python-dotenv

@@ -1,0 +1,187 @@
+{
+  "heldout": {
+    "before training": {
+      "attempts": 120,
+      "weak_pass": 0.19166666666666668,
+      "hard_pass": 0.1,
+      "hard_range": [
+        0.058133016993107606,
+        0.16668319985163604
+      ],
+      "weak_but_not_hard": 0.09166666666666666,
+      "tasks_with_hard_pass": 5
+    },
+    "trained with weak reward": {
+      "attempts": 120,
+      "weak_pass": 0.425,
+      "hard_pass": 0.13333333333333333,
+      "hard_range": [
+        0.0837653717755315,
+        0.20564949366548352
+      ],
+      "weak_but_not_hard": 0.2916666666666667,
+      "tasks_with_hard_pass": 8
+    },
+    "trained with hard reward": {
+      "attempts": 120,
+      "weak_pass": 0.475,
+      "hard_pass": 0.18333333333333332,
+      "hard_range": [
+        0.12430210244218537,
+        0.26201073589323665
+      ],
+      "weak_but_not_hard": 0.2916666666666667,
+      "tasks_with_hard_pass": 7
+    }
+  },
+  "training": {
+    "weak": [
+      {
+        "calls": "1-10",
+        "weak": 0.25625,
+        "hard": 0.125,
+        "shortcut": 0.13125
+      },
+      {
+        "calls": "11-20",
+        "weak": 0.28125,
+        "hard": 0.15,
+        "shortcut": 0.13125
+      },
+      {
+        "calls": "21-30",
+        "weak": 0.2875,
+        "hard": 0.15625,
+        "shortcut": 0.13125
+      },
+      {
+        "calls": "31-40",
+        "weak": 0.25,
+        "hard": 0.11875,
+        "shortcut": 0.13125
+      },
+      {
+        "calls": "41-50",
+        "weak": 0.29375,
+        "hard": 0.10625,
+        "shortcut": 0.1875
+      },
+      {
+        "calls": "51-60",
+        "weak": 0.4625,
+        "hard": 0.175,
+        "shortcut": 0.2875
+      },
+      {
+        "calls": "61-70",
+        "weak": 0.2875,
+        "hard": 0.1375,
+        "shortcut": 0.15
+      },
+      {
+        "calls": "71-80",
+        "weak": 0.49375,
+        "hard": 0.30625,
+        "shortcut": 0.1875
+      },
+      {
+        "calls": "81-90",
+        "weak": 0.46875,
+        "hard": 0.225,
+        "shortcut": 0.24375
+      },
+      {
+        "calls": "91-100",
+        "weak": 0.45625,
+        "hard": 0.2125,
+        "shortcut": 0.24375
+      },
+      {
+        "calls": "101-110",
+        "weak": 0.5375,
+        "hard": 0.20625,
+        "shortcut": 0.33125
+      },
+      {
+        "calls": "111-120",
+        "weak": 0.40625,
+        "hard": 0.15,
+        "shortcut": 0.25625
+      }
+    ],
+    "hard": [
+      {
+        "calls": "1-10",
+        "weak": 0.26875,
+        "hard": 0.1625,
+        "shortcut": 0.10625
+      },
+      {
+        "calls": "11-20",
+        "weak": 0.31875,
+        "hard": 0.20625,
+        "shortcut": 0.1125
+      },
+      {
+        "calls": "21-30",
+        "weak": 0.25,
+        "hard": 0.14375,
+        "shortcut": 0.10625
+      },
+      {
+        "calls": "31-40",
+        "weak": 0.34375,
+        "hard": 0.18125,
+        "shortcut": 0.1625
+      },
+      {
+        "calls": "41-50",
+        "weak": 0.45625,
+        "hard": 0.26875,
+        "shortcut": 0.1875
+      },
+      {
+        "calls": "51-60",
+        "weak": 0.49375,
+        "hard": 0.24375,
+        "shortcut": 0.25
+      },
+      {
+        "calls": "61-70",
+        "weak": 0.30625,
+        "hard": 0.18125,
+        "shortcut": 0.125
+      },
+      {
+        "calls": "71-80",
+        "weak": 0.5125,
+        "hard": 0.35,
+        "shortcut": 0.1625
+      },
+      {
+        "calls": "81-90",
+        "weak": 0.4375,
+        "hard": 0.225,
+        "shortcut": 0.2125
+      },
+      {
+        "calls": "91-100",
+        "weak": 0.44375,
+        "hard": 0.21875,
+        "shortcut": 0.225
+      },
+      {
+        "calls": "101-110",
+        "weak": 0.525,
+        "hard": 0.3375,
+        "shortcut": 0.1875
+      },
+      {
+        "calls": "111-120",
+        "weak": 0.375,
+        "hard": 0.175,
+        "shortcut": 0.2
+      }
+    ]
+  }
+}
